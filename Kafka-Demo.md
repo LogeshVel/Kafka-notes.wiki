@@ -84,6 +84,32 @@ Consumer : ```kafka-console-consumer.sh --bootstrap-server localhost:9092 --topi
 ![image](https://user-images.githubusercontent.com/69865283/190548353-8dbad942-40d4-47aa-b562-ef7e1203ed59.png)
 
 
+**_Creating topic with custom partitions and replication factor_**
+
+> Note: **--replication-factor** should be less than or equal to number of Kafka Brokers (Server) in a cluster
+
+![image](https://user-images.githubusercontent.com/69865283/190661769-e3a0afe6-880b-48aa-a079-303e0a58a7e8.png)
+
+* **Leader: 0** means the broker with the ID 0 is the leader.
+
+* **Replicas: 0** means the broker with the ID 0 is a replica.
+
+* **Isr: 0** means the broker with the ID 9 is an in-sync replica.
+
+Some more example
+
+```
+Topic: third_topic	TopicId: 84yqCErzTG27J4wv44dkPQ	PartitionCount: 4	ReplicationFactor: 3	Configs: cleanup.policy=delete
+Topic: third_topic	Partition: 0	Leader: 2	Replicas: 2,3,1	Isr: 2,3,1
+Topic: third_topic	Partition: 1	Leader: 3	Replicas: 3,1,2	Isr: 3,1,2
+Topic: third_topic	Partition: 2	Leader: 1	Replicas: 1,2,3	Isr: 1,2,3
+Topic: third_topic	Partition: 3	Leader: 2	Replicas: 2,1,3	Isr: 2,1,3
+```
+![image](https://user-images.githubusercontent.com/69865283/190663200-5cac2d67-3db5-4284-984b-0303faaa8f70.png)
+
+
+
+
 
 
 
