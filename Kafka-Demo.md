@@ -197,6 +197,33 @@ Describing the group **cg1** which i have created eariler
 ![image](https://user-images.githubusercontent.com/69865283/190680032-37f30902-b1cc-44bb-b4ea-322bd96d2224.png)
 
 
+**_To Reset the Offsets_**
+
+* To reset the offsets for the particular topic of the particular group
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --group consumer-grp-1 --reset-offsets --to-earliest --execute --topic first_topic```
+
+* To reset the offsets for the all the topics of the particular group
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --group consumer-grp-1 --reset-offsets --to-earliest --execute --all-topics```
+
+> Note: Assignments can only be reset if the group is inactive
+
+![image](https://user-images.githubusercontent.com/69865283/190681590-e4209399-f41d-4b36-a812-f414ffa2fede.png)
+
+--to-earliest makes that the consumers in the group not yet readed any msg.
+
+We could see that in the **LOG-END-OFFSET** and **LAG**
+
+To prove that let me open one consumer in that consumer group
+
+![image](https://user-images.githubusercontent.com/69865283/190682153-90e5ac12-d968-4ae1-aa67-1c43c63caed5.png)
+
+I have received all the msgs from the begining since the offset is set to earliest. Let me now check the offset
+
+![image](https://user-images.githubusercontent.com/69865283/190682333-c892160d-5985-40e3-a30d-7d1e02eff0f2.png)
+
+LAG is 0 (all the messages were read by that group)
 
 
 
