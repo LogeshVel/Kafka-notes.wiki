@@ -235,3 +235,32 @@ LAG is 0 (all the messages were read by that group)
 
 > * If you see one consumer getting all the messages, that probably means that your topic was only created with 1 partition, which you can verify with the kafka-topics --describe command
 
+
+**How to list all Kafka consumers in a consumer groups using the CLI?**
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group <grp_name>```
+
+![image](https://user-images.githubusercontent.com/69865283/190683646-af87ebb3-317a-49cf-9300-cc46267f31df.png)
+
+
+**Listing consumer groups state**
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --list --state```
+
+![image](https://user-images.githubusercontent.com/69865283/190683796-32585de3-a812-4a4c-804d-2ced27adc096.png)
+
+**Describe all consumer groups and state**
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --all-groups  --state```
+
+![image](https://user-images.githubusercontent.com/69865283/190684102-b9e18add-efed-4e2f-984a-b70d0e432f03.png)
+
+
+**_How to delete a consumer group in Kafka_**
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --delete --group <grp_name>```
+
+**_if you want to only delete offsets for a specific topic_**
+
+```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --delete-offsets --group <grp_name> --topic first_topic```
+
