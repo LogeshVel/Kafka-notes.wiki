@@ -127,8 +127,15 @@ To delete a Kafka topic, Use the kafka-topics.sh CLI with the --delete option
 
 ![image](https://user-images.githubusercontent.com/69865283/190666155-38b8e6a5-cc4f-4b76-a50f-b6571b9cfd9b.png)
 
+**_More on Producer_**
 
+![image](https://user-images.githubusercontent.com/69865283/190666934-0d35f636-10a1-4ebf-9687-4b5eceec455a.png)
 
+![image](https://user-images.githubusercontent.com/69865283/190667081-bfef0926-1a8b-48ff-9241-6bf0c3e62708.png)
+
+![image](https://user-images.githubusercontent.com/69865283/190667145-a312b49c-4bdf-44b2-8bbe-8722076e8e08.png)
+
+![image](https://user-images.githubusercontent.com/69865283/190668351-f30627b4-2dae-46fe-9d58-457ee49bc0ac.png)
 
 
 
