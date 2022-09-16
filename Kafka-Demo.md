@@ -226,6 +226,7 @@ I have received all the msgs from the begining since the offset is set to earlie
 LAG is 0 (all the messages were read by that group)
 
 
+![image](https://user-images.githubusercontent.com/69865283/190682706-6d315da9-206f-4c9f-ab92-1b6dbfbeebc2.png)
 
 
 
