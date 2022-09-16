@@ -137,6 +137,15 @@ To delete a Kafka topic, Use the kafka-topics.sh CLI with the --delete option
 
 ![image](https://user-images.githubusercontent.com/69865283/190668351-f30627b4-2dae-46fe-9d58-457ee49bc0ac.png)
 
+**_More on Consumer_**
+
+```kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic first_topic```
+
+If you need to read historical data, using the ```--from-beginning``` option. Otherwise, you will only be reading future data
+
+**By default, the Kafka Console Consumer does not show the key, or any partition information.**
+
+![image](https://user-images.githubusercontent.com/69865283/190669301-d51d431e-15e9-4c76-b26f-b1999c0fe6c9.png)
 
 
 
