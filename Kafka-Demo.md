@@ -182,9 +182,15 @@ _**How to create consumers in a Kafka Consumer Group?**_
 ![image](https://user-images.githubusercontent.com/69865283/190676442-4b680be3-e550-49d2-bc88-7c0833c09578.png)
 
 
+**_List Consumer groups_**
 
+![image](https://user-images.githubusercontent.com/69865283/190678531-cb4abb60-2562-4850-8e64-a866c143fc60.png)
 
+![image](https://user-images.githubusercontent.com/69865283/190678938-743bf8f9-3777-4882-a050-5d87afeb9faa.png)
 
+In the above image you could see the random consumer id for the consumer.
+
+**_In Kafka every consumer is considered as the Consumer group. The Diff is if we provide the --group name then it will be in that group else kafka will assign random group id_**
 
 
 
