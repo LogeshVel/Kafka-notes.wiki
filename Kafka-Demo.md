@@ -229,5 +229,9 @@ LAG is 0 (all the messages were read by that group)
 ![image](https://user-images.githubusercontent.com/69865283/190682706-6d315da9-206f-4c9f-ab92-1b6dbfbeebc2.png)
 
 
+> * If you consume in a consumer groups using the --group command, then if you try using the --from-beginning option afterwards with the same group, it will be ignored. Instead, you need to reset your consumer groups as [shown here](https://www.conduktor.io/kafka/kafka-consumer-group-management-cli-tutorial).
 
+> * If you don't specify a --group option, the consumer group of the consumer will be a random consumer group such as console-consumer-11984
+
+> * If you see one consumer getting all the messages, that probably means that your topic was only created with 1 partition, which you can verify with the kafka-topics --describe command
 
