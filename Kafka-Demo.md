@@ -11,13 +11,31 @@ Download the kafka binaries and then add the kafka bin path to the PATH in .bash
 ### With ZooKeeper
 
 
-Starting the zookeeper.
+**Starting the zookeeper.**
 
 ```zookeeper-server-start.sh ~/Desktop/kafka_2.13-3.2.1/config/zookeeper.properties```
 
-> zookeeper server start command with the properties files
+> zookeeper server start command with the properties file.
 
 ![image](https://user-images.githubusercontent.com/69865283/190542986-afb3546e-e035-4e0a-84bd-3d329258a4df.png)
+
+
+Once the Zookeeper is started keep that terminal running. Open new terminal to start the kafka server.
+
+**Starting Kafka Server**
+
+```kafka-server-start.sh ~/Desktop/kafka_2.13-3.2.1/config/server.properties```
+
+> kafka-server-star with its properties file,
+
+![image](https://user-images.githubusercontent.com/69865283/190544510-5f0285fc-634f-4e71-baa5-b5f10602ffb3.png)
+
+
+Kafka server port
+
+![image](https://user-images.githubusercontent.com/69865283/190544777-78ca08ad-3cfb-4619-b0ab-8a8d4d463f97.png)
+
+
 
 
 
