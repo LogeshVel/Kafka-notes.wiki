@@ -67,7 +67,11 @@ Connect to the broker and list the topics. As of now there is no topics
 
 ![image](https://user-images.githubusercontent.com/69865283/190547491-90a9b0c1-8b9a-47ec-8a69-245f38418a56.png)
 
-we could see that partition is 0 and ReplicationFactor: 1
+we could see that PartitionCount: 1  and ReplicationFactor: 1 (by default since we haven't specified them while creating the topic.). 
+
+Partition: 0 (Partition id starts from 0,..) We have only one partition for that topic so that topic is the leader. Leader: 0
+
+Also, we could give our own values while creating the topic.
 
 Now lets quickly produce and consume on this topic
 
