@@ -147,5 +147,30 @@ If you need to read historical data, using the ```--from-beginning``` option. Ot
 
 ![image](https://user-images.githubusercontent.com/69865283/190669301-d51d431e-15e9-4c76-b26f-b1999c0fe6c9.png)
 
+![image](https://user-images.githubusercontent.com/69865283/190671524-c183b3e5-423c-4bac-9342-179af58a4b17.png)
+
+```
+kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic first_topic --formatter kafka.tools.DefaultMessageFormatter --property print.timestamp=true --property print.key=true --property print.value=true --from-beginning
+```
+
+![image](https://user-images.githubusercontent.com/69865283/190672121-d9d2443c-aa3d-457f-959e-25c0545e6afc.png)
+
+![image](https://user-images.githubusercontent.com/69865283/190672722-79e159c5-61c4-496a-910f-d40223a582cc.png)
+
+More properties are available such as:
+
+* print.partition
+
+* print.offset
+
+* print.headers
+
+* key.separator
+
+* line.separator
+
+* headers.separator
+
+
 
 
