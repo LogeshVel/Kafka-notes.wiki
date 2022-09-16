@@ -36,6 +36,12 @@ Kafka server port
 ![image](https://user-images.githubusercontent.com/69865283/190544777-78ca08ad-3cfb-4619-b0ab-8a8d4d463f97.png)
 
 
+**_Optionally we could change the logs dir for the Zookeeper and Kafka Server in the respective properties files_**
+
+![image](https://user-images.githubusercontent.com/69865283/190545295-28e361a5-cb39-4f74-9767-5e3832085f62.png)
+
+Edit the properties files with the path you desired and then start the Zookeeper and the kafka server using tha properties files.
+
 
 
 
