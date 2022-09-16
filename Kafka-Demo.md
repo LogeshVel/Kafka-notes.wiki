@@ -108,6 +108,26 @@ Topic: third_topic	Partition: 3	Leader: 2	Replicas: 2,1,3	Isr: 2,1,3
 ![image](https://user-images.githubusercontent.com/69865283/190663200-5cac2d67-3db5-4284-984b-0303faaa8f70.png)
 
 
+To increase the number of partitions in a Kafka topic, Use the kafka-topics.sh CLI with the --alter option
+
+![image](https://user-images.githubusercontent.com/69865283/190664707-be39e604-df5b-425e-a873-5943cb6b2fe6.png)
+
+
+```kafka-topics.sh --bootstrap-server localhost:9092 --alter --topic first_topic --partitions 5```
+
+Here are the common mistakes and caveats with the **kafka-topics.sh --alter** command:
+
+This command is NOT RECOMMENDED to run when your consumers are relying on **key-based ordering as changing the number of partitions changes the key-hashing technique**
+
+* _You can only add partitions, not remove partitions_
+
+To delete a Kafka topic, Use the kafka-topics.sh CLI with the --delete option
+
+```kafka-topics.sh --bootstrap-server localhost:9092 --delete --topic first_topic```
+
+![image](https://user-images.githubusercontent.com/69865283/190666155-38b8e6a5-cc4f-4b76-a50f-b6571b9cfd9b.png)
+
+
 
 
 
