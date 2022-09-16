@@ -171,6 +171,26 @@ More properties are available such as:
 
 * headers.separator
 
+_**How to create consumers in a Kafka Consumer Group?**_
+
+* Create a first kafka-console-consumer and assign a group name with **--group**
+
+![image](https://user-images.githubusercontent.com/69865283/190674319-b40bad92-b261-46d6-8f47-79220b9fdd57.png)
+
+![image](https://user-images.githubusercontent.com/69865283/190674375-feb5abb6-6234-406f-a0d4-e1200459f8c4.png)
+
+![image](https://user-images.githubusercontent.com/69865283/190676442-4b680be3-e550-49d2-bc88-7c0833c09578.png)
+
+
+
+
+
+
+
+
+
+
+
 
 
 
