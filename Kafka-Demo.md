@@ -48,6 +48,38 @@ Edit the properties files with the path you desired and then start the Zookeeper
 
 **Now we are ready to use  the kafka**
 
+Connect to the broker and list the topics. As of now there is no topics
+
+```kafka-topics.sh --bootstrap-server localhost:9092 --list```
+
+![image](https://user-images.githubusercontent.com/69865283/190546915-d47fa416-d9ac-4435-a5b4-40fc419223f8.png)
+
+
+**Create topic**
+
+```kafka-topics.sh --bootstrap-server localhost:9092 --topic first_topic --create```
+
+![image](https://user-images.githubusercontent.com/69865283/190547304-7cb38cc4-7871-466b-bc11-24ad61d046fc.png)
+
+**Describe the topic**
+
+```kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic first_topic```
+
+![image](https://user-images.githubusercontent.com/69865283/190547491-90a9b0c1-8b9a-47ec-8a69-245f38418a56.png)
+
+we could see that partition is 0 and ReplicationFactor: 1
+
+Now lets quickly produce and consume on this topic
+
+**Producer and Consumer**
+
+Producer : ```kafka-console-producer.sh --bootstrap-server localhost:9092 --topic first_topic```
+
+Consumer : ```kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic first_topic --from-beginning```
+
+![image](https://user-images.githubusercontent.com/69865283/190548353-8dbad942-40d4-47aa-b562-ef7e1203ed59.png)
+
+
 
 
 
