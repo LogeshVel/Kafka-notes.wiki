@@ -192,6 +192,9 @@ In the above image you could see the random consumer id for the consumer.
 
 **_In Kafka every consumer is considered as the Consumer group. The Diff is if we provide the --group name then it will be in that group else kafka will assign random group id_**
 
+Describing the group **cg1** which i have created eariler
+
+![image](https://user-images.githubusercontent.com/69865283/190680032-37f30902-b1cc-44bb-b4ea-322bd96d2224.png)
 
 
 
