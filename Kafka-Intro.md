@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/69865283/190842099-d7192d45-04df-4f87-b107-1e9986b67469.png)
+
+
 Kafka consists of Records, Topics, Consumers, Producers, Brokers, Logs, Partitions, and Clusters. 
 
 * Records can have key (optional), value and timestamp. Kafka Records are immutable. 
