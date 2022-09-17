@@ -35,3 +35,13 @@ If we have one Topic with 2 Partitions and
 > In Kafka, every consumers are treated as Consumer Groups. Every consumers will have the group name. Either the group name is provided by us while connecting the consumer with the broker or if not provided then the Broker will generate random group id for that consumer.
 
 **_Kafka produce message once consumed many times (by many consumers)_** the main difference between the Pub/Sub model and the Kafka is that in **_Pub/Sub model the message is pushed to the consumer by the broker where as in Kafka only the consumer reads the message from the Broker_**
+
+
+![image](https://user-images.githubusercontent.com/69865283/190838409-6bb2a1c9-48df-4802-95bd-4085036b723e.png)
+
+
+
+
+
+
+
