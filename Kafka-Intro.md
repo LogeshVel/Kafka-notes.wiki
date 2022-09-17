@@ -9,6 +9,9 @@ Kafka consists of Records, Topics, Consumers, Producers, Brokers, Logs, Partitio
 * The Kafka Cluster consists of many Kafka Brokers on many servers. Broker sometimes refer to more of a logical system or as Kafka as a whole.
 
 
+> Every broker on a Kafka cluster is also named a Bootstrap Server. All brokers have the metadata required for the clients (producer or consumer) to discover brokers. When a client connects to one of the brokers (which are already configured as bootstrap servers in the Kafka configuration) it makes a "metadata request". The response includes information about topics, partitions, leader brokers, etc. Once the client gets this info,
+
+
 ![image](https://user-images.githubusercontent.com/69865283/190837553-eafbab0d-99c9-42a3-8680-09c373745859.png)
 
 **Kafka kind of works as both the Queue and Pub/Sub**
@@ -42,9 +45,6 @@ If we have one Topic with 2 Partitions and
 
 
 ![image](https://user-images.githubusercontent.com/69865283/190838489-b4c9a593-16e6-4e9e-802e-1ec46876d157.png)
-
-
-Every broker on a Kafka cluster is also named a Bootstrap Server. All brokers have the metadata required for the clients (producer or consumer) to discover brokers. When a client connects to one of the brokers (which are already configured as bootstrap servers in the Kafka configuration) it makes a "metadata request". The response includes information about topics, partitions, leader brokers, etc. Once the client gets this info,
 
 
 
