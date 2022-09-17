@@ -47,4 +47,6 @@ If we have one Topic with 2 Partitions and
 ![image](https://user-images.githubusercontent.com/69865283/190838489-b4c9a593-16e6-4e9e-802e-1ec46876d157.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/190838768-7e4edcb6-fa7b-43e7-81fd-48a5ce4ac678.png)
+
 
