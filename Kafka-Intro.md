@@ -11,4 +11,27 @@ Kafka consists of Records, Topics, Consumers, Producers, Brokers, Logs, Partitio
 
 ![image](https://user-images.githubusercontent.com/69865283/190837553-eafbab0d-99c9-42a3-8680-09c373745859.png)
 
+**Kafka kind of works as both the Queue and Pub/Sub**
+
+* Acts as Queue with the help of Consumer Groups since the msg in one partition of the Topic is execlty consumed by one consumer in that group. If the message is consumed by one consumer of the Group then the same message cannot be consumed by any other consumers in that group. (but we could change the offsets to reconsume the msg)
+
+```
+Consumer in a Consumer Group can consume data from any number of partitions but the msgs from one partition can only be consumed by one Consumer in that Consumer group.
+
+Ex:
+If we have one Topic with 2 Partitions and 
+- If we have 1 Consumer in the Consumer group then the Consumer1 consumes data from both the partitions. (this is kind of equal to normal consumer [we explicity haven't given the conusmer group but Kafka will generate random group id/name ]consuming msg of the Topic from the broker)
+
+- If we have 2 Consumers in the Consumer group then the Consumer1 will consume msg from one partition and Consumer2 consumes msg from other partitons.
+
+- If we have 3 Consumers in that Consumer group then one Consumer (the extra consumer.) will be idle (inactive). can be used for redundancy.
+
+```
+
+* Acts as Pub/Sub (not exactly since brokers won't push data to consumers only the consumers consumes the data) with the single consumer.
+
+> Note: This comparison is kind of relating with those existing models like kafka. 
+
+> In Kafka, every consumers are treated as Consumer Groups. Every consumers will have the group name. Either the group name is provided by us while connecting the consumer with the broker or if not provided then the Broker will generate random group id for that consumer.
+
 **_Kafka produce message once consumed many times (by many consumers)_** the main difference between the Pub/Sub model and the Kafka is that in **_Pub/Sub model the message is pushed to the consumer by the broker where as in Kafka only the consumer reads the message from the Broker_**
