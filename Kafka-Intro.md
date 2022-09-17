@@ -41,7 +41,10 @@ If we have one Topic with 2 Partitions and
 
 
 
+![image](https://user-images.githubusercontent.com/69865283/190838489-b4c9a593-16e6-4e9e-802e-1ec46876d157.png)
 
+
+Every broker on a Kafka cluster is also named a Bootstrap Server. All brokers have the metadata required for the clients (producer or consumer) to discover brokers. When a client connects to one of the brokers (which are already configured as bootstrap servers in the Kafka configuration) it makes a "metadata request". The response includes information about topics, partitions, leader brokers, etc. Once the client gets this info,
 
 
 
