@@ -7,3 +7,8 @@ Kafka consists of Records, Topics, Consumers, Producers, Brokers, Logs, Partitio
 * The Kafka Consumer API is used to consume a stream of records from Kafka. 
 * A Broker is a Kafka server that runs in a Kafka Cluster. Kafka Brokers form a cluster. 
 * The Kafka Cluster consists of many Kafka Brokers on many servers. Broker sometimes refer to more of a logical system or as Kafka as a whole.
+
+
+![image](https://user-images.githubusercontent.com/69865283/190837553-eafbab0d-99c9-42a3-8680-09c373745859.png)
+
+**_Kafka produce message once consumed many times (by many consumers)_** the main difference between the Pub/Sub model and the Kafka is that in **_Pub/Sub model the message is pushed to the consumer by the broker where as in Kafka only the consumer reads the message from the Broker_**
