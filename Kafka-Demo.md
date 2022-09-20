@@ -26,7 +26,7 @@ Once the Zookeeper is started keep that terminal running. Open new terminal to s
 
 ```kafka-server-start.sh ~/Desktop/kafka_2.13-3.2.1/config/server.properties```
 
-> kafka-server-star with its properties file,
+> kafka-server-start with its properties file,
 
 ![image](https://user-images.githubusercontent.com/69865283/190544510-5f0285fc-634f-4e71-baa5-b5f10602ffb3.png)
 
