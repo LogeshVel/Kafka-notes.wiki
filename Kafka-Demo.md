@@ -264,3 +264,7 @@ LAG is 0 (all the messages were read by that group)
 
 ```kafka-consumer-groups.sh --bootstrap-server localhost:9092 --delete-offsets --group <grp_name> --topic first_topic```
 
+### Without Zookeeper
+
+[Doc](https://www.conduktor.io/kafka/kafka-kraft-mode)
+
