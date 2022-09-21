@@ -56,3 +56,9 @@ If we have one Topic with 2 Partitions and
 ![image](https://user-images.githubusercontent.com/69865283/190838768-7e4edcb6-fa7b-43e7-81fd-48a5ce4ac678.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/191406254-1d8fba05-6fc4-4264-9af2-a8bc64a7c4ab.png)
+
+
+![image](https://user-images.githubusercontent.com/69865283/191406287-a44e9e77-24d8-4e99-a883-79470a98da1b.png)
+
+
