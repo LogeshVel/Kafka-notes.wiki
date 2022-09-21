@@ -1,3 +1,12 @@
+**MQTT**
+
+Push based model. The Broker will push the message to the machine that subscribed to that topic once it is connected to the Broker.
+
+**Kafka**
+
+Pull based model. The machine will poll for the message 
+
+
 ![image](https://user-images.githubusercontent.com/69865283/191405337-b3c88d13-d6e0-41bc-8c60-970dba9b1c9a.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/191405392-843e3f42-8839-4775-8f74-df4366465ffb.png)
