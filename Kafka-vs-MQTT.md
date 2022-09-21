@@ -4,3 +4,8 @@
 
 
 **_Kafka focuses on the storage and reading of data, aiming at streaming data processing scenarios with high real-time performance, while MQTT broker focuses on communication between client and server._**
+
+
+![image](https://user-images.githubusercontent.com/69865283/191405722-f93ec825-49c9-4fc8-8e77-4ef5d831ce4c.png)
+
+
